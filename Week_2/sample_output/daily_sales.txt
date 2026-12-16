@@ -1,0 +1,4 @@
+Daily sales
+Sun 3600
+Mon 4200
+Tue 3900
